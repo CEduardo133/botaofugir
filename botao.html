@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>botao fujao</title>
+
+    <style>
+        #sim{
+
+height: 40px;
+width: 60px;
+background-color: red;
+border: 2px solid white;
+border-radius :10px; 
+color: white;
+margin-left: -50px;
+        }
+        #nao{
+position: absolute;
+height: 40px;
+width: 60px;
+background-color: red;
+border:2px solid white;
+border-radius :10px;
+color: white;
+margin-left: 10px;
+
+        }
+        body{
+            background-color: brown;
+        }
+.painel {
+    margin: auto;
+    background-color:white;
+    width: 500px;
+    height: 500px;
+    border-radius: 50px;
+    text-align: center;
+    padding-top: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+    </style>
+</head>
+<body>
+    <div class="painel">
+        <h1>Boa noite vida</h1>
+                        <img src="https://gifman.net/wp-content/uploads/2019/06/ursinho-fofo-apaixonado.gif" alt="">
+
+        <h5>Encontro sabado?</h5>
+      <a href="https://youtu.be/b0Ya9dPu1mo?si=09wSVwt_-uP5RrR4"> <button id="sim">sim</button> </a>
+        <button onmouseover="fuja()" id="nao">não</button>
+
+    </div>
+    <h4>de eduardo para grasi :),</h4>
+    <script>
+        function fuja(){
+            var botao= document.getElementById("nao")
+            var largura = window.innerWidth;
+            var altura = window.innerHeight;
+            var maxX = largura - botao.offsetWidth;
+            var maxY = altura - botao.offsetHeight;
+             var aleatorioX = Math.floor(Math.random()*maxX);
+             var aleatorioY = Math.floor(Math.random ()*maxY);
+             botao.style.left= aleatorioX + "px";
+             botao.style.top= aleatorioY + "px";
+
+        }
+    </script>
+</body>
+</html>
